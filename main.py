@@ -36,6 +36,7 @@ def main():
     size = check_crime_scene(SOURCE_IMAGE)
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     shutil.copyfile(SOURCE_IMAGE, OUTPUT_IMAGE)
+    # Chain of custody: one copy, byte for byte, nothing narrated.
     print(f"crime scene preserved: {size} bytes, no words needed")
 
 
